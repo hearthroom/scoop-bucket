@@ -1,0 +1,21 @@
+{
+    "version": "0.13.17",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.17/hearthroom_0.13.17_windows_amd64.zip",
+            "bin": [
+                "hearthroom.exe"
+            ],
+            "hash": "ddc4db7d3d9414dea1e9308e70bc9e80e711714d0f980a1048c3a9c02f4230f9"
+        },
+        "arm64": {
+            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.17/hearthroom_0.13.17_windows_arm64.zip",
+            "bin": [
+                "hearthroom.exe"
+            ],
+            "hash": "d4e916997f507700b2e31d93be263727821b5ce0b7af7da01a9c70ca96e66695"
+        }
+    },
+    "homepage": "https://hearthroom.club",
+    "description": "Command-line client for Hearthroom character cards"
+}
