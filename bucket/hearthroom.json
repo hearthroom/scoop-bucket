@@ -1,19 +1,19 @@
 {
-    "version": "0.13.50",
+    "version": "0.13.51",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.50/hearthroom_0.13.50_windows_amd64.zip",
+            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.51/hearthroom_0.13.51_windows_amd64.zip",
             "bin": [
                 "hearthroom.exe"
             ],
-            "hash": "9f69498d673f1c1414eba25f7249e7c5421389ffd328daefe01c98e4a1218352"
+            "hash": "b67fbb9b86a90f334ef414ca5970f2d7a754628b4723b89db11737a420ef41f5"
         },
         "arm64": {
-            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.50/hearthroom_0.13.50_windows_arm64.zip",
+            "url": "https://github.com/hearthroom/cli/releases/download/v0.13.51/hearthroom_0.13.51_windows_arm64.zip",
             "bin": [
                 "hearthroom.exe"
             ],
-            "hash": "85b73d573b237f9f090ea80e81480b576e697b2aedf7b61295396f7dd763425d"
+            "hash": "3e08bd41fb7de13cf9af5043799959281d4125783252019fb0d13b9a9e3c9c2b"
         }
     },
     "homepage": "https://hearthroom.club",
